@@ -121,7 +121,7 @@ Addressing these limitations and incorporating additional datasets will contribu
  
 ## Contact & Connect
 
-For further inquiries or to discuss potential collaborations, please feel free to connect with me on [LinkedIn]([https://www.linkedin.com/in/rithyvira/](https://www.linkedin.com/in/raushan-kumar-6a1171382).
+For further inquiries or to discuss potential collaborations, please feel free to connect with me on [LinkedIn]([(https://www.linkedin.com/in/raushan-kumar-6a1171382)](https://www.linkedin.com/in/raushan-kumar-6a1171382).
 
 
 
